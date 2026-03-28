@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.vlz.laborexchange_chatservice.service.ChatServiceTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-03-23T08:31:42.329Z" hostname="TRV" time="1.971">
+  <properties/>
+  <testcase name="markRead_callsRepository()" classname="com.vlz.laborexchange_chatservice.service.ChatServiceTest" time="1.805"/>
+  <testcase name="sendMessage_userNotInConversation_throwsForbidden()" classname="com.vlz.laborexchange_chatservice.service.ChatServiceTest" time="0.085"/>
+  <testcase name="getConversations_returnsAllForUser()" classname="com.vlz.laborexchange_chatservice.service.ChatServiceTest" time="0.017"/>
+  <testcase name="getOrCreateConversation_existingConversation_returnsExisting()" classname="com.vlz.laborexchange_chatservice.service.ChatServiceTest" time="0.007"/>
+  <testcase name="getMessages_validAccess_returnsPaginatedMessages()" classname="com.vlz.laborexchange_chatservice.service.ChatServiceTest" time="0.01"/>
+  <testcase name="sendMessage_validConversation_savesAndReturnsDto()" classname="com.vlz.laborexchange_chatservice.service.ChatServiceTest" time="0.02"/>
+  <testcase name="getOrCreateConversation_selfChat_throwsBadRequest()" classname="com.vlz.laborexchange_chatservice.service.ChatServiceTest" time="0.003"/>
+  <testcase name="getOrCreateConversation_newConversation_createsAndReturns()" classname="com.vlz.laborexchange_chatservice.service.ChatServiceTest" time="0.004"/>
+  <testcase name="getConversation_notFound_throwsNotFound()" classname="com.vlz.laborexchange_chatservice.service.ChatServiceTest" time="0.008"/>
+  <system-out><![CDATA[13:31:44.266 [Test worker] INFO com.vlz.laborexchange_chatservice.service.ChatService -- Message sent: conv=1 sender=10
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
